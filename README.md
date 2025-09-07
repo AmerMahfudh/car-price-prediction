@@ -65,3 +65,9 @@ Some of the key visualizations generated in the project:
    ```bash
    git clone https://github.com/your-username/car-price-prediction.git
    cd car-price-prediction
+   ```
+2. Install required packages
+
+3.Run the notebook or Python script to reproduce results.
+ذذذذ
+   ذذذ
